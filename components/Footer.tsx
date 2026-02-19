@@ -34,7 +34,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/life-cunningham-2727b437b/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-neutral-900 transition-colors"
