@@ -19,7 +19,7 @@ export function Footer() {
             <ul className="flex flex-wrap gap-8 text-sm text-neutral-600">
               <li>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/UltimateLife6"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-neutral-900 transition-colors"
