@@ -11,15 +11,11 @@ export default function Contact() {
         <div>
           <h2 className="text-sm font-medium text-neutral-500">Email</h2>
           <a
-            href="mailto:hello@risedevelopment.com"
+            href="mailto:lifecunningham@risedevelopment.io"
             className="mt-1 block text-neutral-900 hover:underline"
           >
-            hello@risedevelopment.com
+            lifecunningham@risedevelopment.io
           </a>
-          <p className="mt-2 text-sm text-neutral-500">
-            Replace with your real email. I’ll add a contact form when it’s
-            wired up.
-          </p>
         </div>
         {/* Optional: "Book a call" CTA for later */}
         {/* <div>
