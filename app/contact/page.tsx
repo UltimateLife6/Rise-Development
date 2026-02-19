@@ -5,7 +5,7 @@ export default function Contact() {
         Contact
       </h1>
       <p className="mt-4 text-neutral-600">
-        Simple and professional. Have a project in mind? Get in touch.
+        Have a project in mind? Get in touch.
       </p>
       <div className="mt-12 space-y-8">
         <div>
